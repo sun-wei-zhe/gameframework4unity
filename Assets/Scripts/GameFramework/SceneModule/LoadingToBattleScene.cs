@@ -10,7 +10,6 @@ using System;
 using Cysharp.Threading.Tasks;
 using GameFramework.GameCore;
 using GameFramework.Utils;
-using Gameplay.Modules.Puzzle;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -25,19 +24,11 @@ namespace GameFramework.Loading
 
         protected override void OnShowStart()
         {
-            var sceneData = Game.Scene.GetSceneData<PuzzleSceneData>();
-            var stageId = sceneData.PuzzleData.stageID;
-            var stageCfg = Game.Config.Get<StageConfig>(stageId);
-            var artworkCfg = Game.Config.Get<ArtworksConfig>(stageCfg.ArtWork);
-            _imgPuzzlePreview.sprite = Game.Asset.Load<Sprite>(artworkCfg.Painting);
-            
-            // Vector2 originalSize = new Vector2(_imgPuzzlePreview.sprite.rect.width, _imgPuzzlePreview.sprite.rect.height);
-            // Vector2 containerSize = new Vector2(500, 500);
-            // float scaleRatio = Mathf.Min(
-            //     containerSize.x / originalSize.x,
-            //     containerSize.y / originalSize.y
-            // );
-            // _imgPuzzlePreview.rectTransform.sizeDelta = originalSize * scaleRatio;
+            //var sceneData = Game.Scene.GetSceneData<PuzzleSceneData>();
+            //var stageId = sceneData.PuzzleData.stageID;
+            //var stageCfg = Game.Config.Get<StageConfig>(stageId);
+            //var artworkCfg = Game.Config.Get<ArtworksConfig>(stageCfg.ArtWork);
+            //_imgPuzzlePreview.sprite = Game.Asset.Load<Sprite>(artworkCfg.Painting);
         }
 
         protected override async UniTaskVoid DoLoading()
