@@ -1,0 +1,16 @@
+{
+    "name": "Telepathy",
+    "rootNamespace": "",
+    "references": [
+        "GUID:b9a6831ebfceebc4091fdd3a25b38454"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

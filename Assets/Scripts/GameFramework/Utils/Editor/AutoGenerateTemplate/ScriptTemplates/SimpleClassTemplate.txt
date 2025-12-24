@@ -1,0 +1,21 @@
+&&MenuName=SimpleClass_Template&&
+&&Priority=0&&
+// ==================================================
+// Copyright (c) CataProject. All rights reserved.
+// @Author: ##Author##
+// @Maintainer: ##Author##
+// @Description: ##Description##
+// @Date: ##Year##-##Month##-##Day##
+// ==================================================
+
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+/// <summary>
+/// ##Description##
+/// </summary>
+public class ##ClassName## : MonoBehaviour
+{
+
+}

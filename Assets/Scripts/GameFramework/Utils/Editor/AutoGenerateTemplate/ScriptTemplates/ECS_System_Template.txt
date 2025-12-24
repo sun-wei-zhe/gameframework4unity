@@ -1,0 +1,27 @@
+&&MenuName=ECS_System_Template&&
+&&Priority=0&&
+// ==================================================
+// Copyright (c) CataProject. All rights reserved.
+// @Author: ##Author##
+// @Maintainer: ##Author##
+// @Description: ##Description##
+// @Date: ##Year##-##Month##-##Day##
+// ==================================================
+
+using Unity.Entities;
+
+/// <summary>
+/// ##Description##
+/// </summary>
+public partial struct ##ClassName## : ISystem
+{
+    public void OnCreate(ref SystemState state)
+    {
+
+    }
+
+    public void OnUpdate(ref SystemState state)
+    {
+
+    }
+}

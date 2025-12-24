@@ -1,0 +1,49 @@
+&&MenuName=Class_Template&&
+&&Priority=1&&
+// ==================================================
+// Copyright (c) CataProject. All rights reserved.
+// @Author: ##Author##
+// @Maintainer: ##Author##
+// @Description: ##Description##
+// @Date: ##Year##-##Month##-##Day##
+// ==================================================
+
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+/// <summary>
+/// ##Description##
+/// </summary>
+public sealed class ##ClassName## : MonoBehaviour
+{
+
+    #region Const
+
+    #endregion
+
+    #region Public Attributes
+
+    #endregion
+
+    #region Private Attributes
+
+    #endregion
+
+    #region Unity Methods
+
+    #endregion
+
+    #region Public Methods
+
+    #endregion
+
+    #region Override Methods
+
+    #endregion
+
+    #region Private Methods
+
+    #endregion
+
+}
